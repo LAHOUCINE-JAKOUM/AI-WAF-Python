@@ -56,7 +56,3 @@ No HTTP listener, network calls, persistence, alert transport, or traffic
 enforcement is implemented. Do not use this scorer as an operational firewall
 or rely on its output for security decisions.
 
-## Author
-
-**LAHOUCINE JAKOUM** — Cybersecurity & AI Enthusiast 🇲🇦  
-📧 houssainjacoum91@gmail.com
